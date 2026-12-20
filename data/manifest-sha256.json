@@ -1,0 +1,12 @@
+{
+  "wards-source.geojson": "2dff80b6f514e644b9a428696909216e9d22aedd07c8ebab33192ec9e3cb1ab2",
+  "landsat-item.json": "6c3ee8b6860b5c0a632b62abf261f323ed6c95c8da48ab291ca1625453ba81c0",
+  "observed.json": "790f4b81110cbde32a5dbb2b738bd616fbc3f30b06e0b973fef6485b651f1c21",
+  "satellite/QA_PIXEL.tif": "8e02b1aca9624f87de4aed4ce6753ada5aa1730c1c2f7df1674975c4ea51f5b8",
+  "satellite/QA_RADSAT.tif": "74101268df2026389cd99c4b1beddd21c5d78a65b51c360b7157be669a1c550b",
+  "satellite/SR_B4.tif": "5f8d57e59e4abe537737f9f96ddd5c3769346008e1a88d7e5cc3cc1d3730392e",
+  "satellite/SR_B5.tif": "192c8bfeba477215dd283999485286342f1d23756efd2aa9e1e6458f35a37fb1",
+  "satellite/SR_B6.tif": "850bc5bc1feb9f2bd0ef3ba4bc65841e28d58ff0734b684b418d820a112500af",
+  "satellite/ST_B10.tif": "2871ea47ac1d01fdb218988ae108cbf9513541d458ba3dc11193b49907aeed21",
+  "satellite/metadata.json": "98bcdf27287eb6b90bfe65c84a359066e03546e63517d59ddb258d0b0f58d61d"
+}

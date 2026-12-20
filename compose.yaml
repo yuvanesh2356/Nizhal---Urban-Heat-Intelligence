@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: canopy
+      POSTGRES_USER: canopy
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-canopy_local_demo}
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U canopy -d canopy"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql://canopy:${POSTGRES_PASSWORD:-canopy_local_demo}@db:5432/canopy
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - canopy_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+volumes:
+  postgis_data:
+  canopy_data:

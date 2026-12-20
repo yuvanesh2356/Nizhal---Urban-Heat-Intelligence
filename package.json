@@ -1,0 +1,1 @@
+{"name":"nizhal-fullstack","private":true,"scripts":{"dev":"bash scripts/dev.sh","install:frontend":"npm --prefix frontend ci","build":"npm --prefix frontend run build"}}

@@ -1,0 +1,8 @@
+{
+  "source": "USGS Landsat Collection 2 Level-2 via Microsoft Planetary Computer",
+  "scene_id": "LC08_L2SP_142051_20250315_02_T1",
+  "date": "2025-03-15",
+  "scene_cloud_cover": 0.55,
+  "source_url": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
+  "mode": "observed"
+}
